@@ -1,0 +1,27 @@
+# Local environment files and credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Dependencies and Python environments
+node_modules/
+.venv/
+
+# Build output and caches
+/build/
+/dist/
+/coverage/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local editor and operating system files
+.idea/workspace.xml
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
